@@ -1,0 +1,141 @@
+/* Reset básico */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+@media (max-width: 480px) {
+    .contenedor-formulario {
+        width: 90%;
+        padding: 20px;
+    }
+    #contenedor-video {
+        width: 100%;
+        max-width: 300px;
+        height: auto;
+    }
+    .carta {
+        font-size: 0.9em;
+    }
+}
+
+
+
+.contenedor-formulario {
+    background-image: url('img/gato.jpg');
+    background-size: cover;       /* cubre todo el contenedor */
+    background-position: center;  /* centra la imagen */
+    background-repeat: no-repeat; /* no se repite */
+    padding: 30px 20px;
+    border-radius: 20px;
+    box-shadow: 0 0 20px rgba(0,0,0,0.2);
+    max-width: 400px;
+    width: 90%;
+}
+
+body {
+
+    font-family: "Playwrite AU QLD", sans-serif;
+    background-image: url('img/foto_3.jpg'); /* ruta a tu imagen */
+    background-size: cover;       /* cubre toda la pantalla */
+    background-position: center;  /* centra la imagen */
+    background-repeat: no-repeat; /* no se repite */
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    text-align: center;
+}
+.estrella {
+    position: fixed;
+    top: -10px;
+    width: 2px;
+    height: 100px;
+    background: linear-gradient(white, transparent);
+    pointer-events: none;
+    animation: caer 3s linear infinite;
+    z-index: 0;
+}
+
+@keyframes caer {
+    0% { transform: translateY(0) translateX(0); opacity: 1; }
+    100% { transform: translateY(100vh) translateX(50px); opacity: 0; }
+}
+
+
+.contenedor-formulario {
+    background-color: #ada895;
+    padding: 30px 20px;
+    border-radius: 20px;
+    box-shadow: 0 0 20px rgba(0,0,0,0.2);
+    max-width: 400px;
+    width: 90%;
+}
+
+/* Carrusel de cartas */
+.carrusel {
+    position: relative;
+    height: 150px;
+    margin: 20px 0;
+    overflow: hidden;
+}
+
+.carta {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    padding: 20px;
+    border-radius: 15px;
+    background-color: transparent;
+    display: none;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    transition: all 0.3s ease;
+}
+
+.carta.activo {
+    display: flex;
+}
+
+/* Botones */
+.botones {
+    display: flex;
+    justify-content: space-between;
+    margin-top: 10px;
+}
+
+button {
+    background-color: #d1a5ca;
+    color: #fff;
+    border: none;
+    padding: 10px 20px;
+    border-radius: 10px;
+    font-weight: bold;
+    cursor: pointer;
+    transition: background-color 0.3s;
+}
+
+button:hover {
+    background-color: #d1a5ca;
+}
+
+/* Responsive para móviles */
+@media (max-width: 480px) {
+    .contenedor-formulario {
+        padding: 20px 15px;
+    }
+    .carta {
+        font-size: 0.9em;
+        height: 120px;
+    }
+    button {
+        padding: 8px 15px;
+        font-size: 0.9em;
+    }
+}
+
+
